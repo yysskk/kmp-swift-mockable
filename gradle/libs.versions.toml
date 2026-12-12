@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.13"
 kotlin-compile-testing = "0.14.0"
 kover = "0.9.11"
